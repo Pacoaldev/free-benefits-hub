@@ -54,11 +54,20 @@
     return "caduca en " + days + " días";
   }
 
+  function cardState(b) {
+    var f = b.flags || {};
+    var r = b.requirements || {};
+    if (f.creditCard === true || r.card === true || r.card === "required" || r.card === "yes") return "yes";
+    if (r.card === "no" && f.creditCard !== true) return "no";
+    return "unverified";
+  }
+
   function flagsOf(b) {
     var f = b.flags || {};
     var r = b.requirements || {};
     return {
-      creditCard: f.creditCard === true || r.card === true || r.card === "required",
+      creditCard: cardState(b) === "yes",
+      cardState: cardState(b),
       autoRenewal: f.autoRenewal === true || !!(b.autoRenewal && b.autoRenewal.risk),
       identity: f.identity === true || !!(r.identity && r.identity !== "none" && r.identity !== false),
       region: f.region === true || !!(r.region && r.region !== "global" && r.region !== "ES" && r.region !== "none"),
@@ -110,7 +119,9 @@
 
     var days = daysUntil(b.deadline);
     var deadlineText;
-    if (days === null) {
+    if (days === null && b.validity) {
+      deadlineText = "Vigencia limitada: " + b.validity;
+    } else if (days === null) {
       deadlineText = "Sin caducidad (free tier permanente)";
     } else {
       deadlineText = "Caduca el " + b.deadline.slice(0, 10) + " · " + countdownLabel(days);
@@ -118,11 +129,10 @@
     var deadlineClass = "deadline" + (days === null ? " none" : (days <= 2 ? " soon" : ""));
 
     var chips = el("div", { className: "chips" });
-    chips.appendChild(el("span", {
-      className: "chip " + (flags.creditCard ? "card-req" : "no-card"),
-      text: flags.creditCard ? "Requiere tarjeta" : "Sin tarjeta"
-    }));
-    if (flags.autoRenewal) chips.appendChild(el("span", { className: "chip warn", text: "Auto-renovación" }));
+    var cardChipClass = flags.cardState === "yes" ? "card-req" : (flags.cardState === "no" ? "no-card" : "warn");
+    var cardChipText = flags.cardState === "yes" ? "Requiere tarjeta" : (flags.cardState === "no" ? "Sin tarjeta" : "Tarjeta: unverified");
+    chips.appendChild(el("span", { className: "chip " + cardChipClass, text: cardChipText }));
+    if (flags.autoRenewal) chips.appendChild(el("span", { className: "chip warn", text: b.autoRenewal && b.autoRenewal.risk ? "Riesgo de cargo" : "Auto-renovación" }));
     if (flags.identity) chips.appendChild(el("span", { className: "chip warn", text: "Identidad" }));
     if (flags.region) chips.appendChild(el("span", { className: "chip info", text: "Región: " + ((b.requirements || {}).region || "restringida") }));
     if (flags.newUserOnly) chips.appendChild(el("span", { className: "chip info", text: "Solo nuevos" }));
@@ -131,7 +141,7 @@
     var req = b.requirements || {};
     var reqs = el("ul", { className: "reqs" }, [
       el("li", null, [el("b", { text: "País: " }), req.country || "unverified"]),
-      el("li", null, [el("b", { text: "Tarjeta: " }), flags.creditCard ? "sí (descartar)" : "no"]),
+      el("li", null, [el("b", { text: "Tarjeta: " }), flags.cardState === "yes" ? "sí (descartar)" : flags.cardState]),
       el("li", null, [el("b", { text: "Identidad: " }), req.identity || "no"]),
       el("li", null, [el("b", { text: "Región: " }), req.region || "global"]),
       el("li", null, [el("b", { text: "Solo nuevos: " }), flags.newUserOnly ? "sí" : "no"])
@@ -168,7 +178,7 @@
         case "today": return active && (String(b.lastChecked || "").slice(0, 10) === scanDay || String(b.firstSeen || "").slice(0, 10) === scanDay);
         case "stier": return active && b.rank === "S";
         case "expiring": return active && ((d !== null && d >= 0 && d <= 30) || isUrgent(b));
-        case "permanent": return active && !b.deadline && b.status !== "redeemed" && b.status !== "collected";
+        case "permanent": return active && !b.deadline && !b.validity && b.status !== "redeemed" && b.status !== "collected";
         case "redeemed": return b.status === "redeemed" || b.redeemed === true;
         case "collection": return b.status === "collected" || b.collected === true;
         case "archived": return b.status === "archived";
@@ -194,6 +204,9 @@
       var rd = daysUntil(b.autoRenewal && b.autoRenewal.date);
       if (b.status !== "archived" && rd !== null && rd >= 0 && rd <= 2 && b.autoRenewal && b.autoRenewal.risk) {
         out.push(el("div", null, [el("strong", { text: "Riesgo de cargo en <48h: " }), b.name + " — renueva el " + b.autoRenewal.date.slice(0, 10)]));
+      }
+      if (b.status !== "archived" && b.autoRenewal && b.autoRenewal.risk) {
+        out.push(el("div", null, [el("strong", { text: "Riesgo de cargo: " }), b.name + " — " + (b.autoRenewal.note || "revisa la renovación automática")]));
       }
     });
     return out.slice(0, 5);

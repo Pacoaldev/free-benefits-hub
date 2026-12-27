@@ -1,0 +1,465 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "lastScan": "2026-12-27T17:55:00Z",
+    "lastReport": "reports/2026-12-27.md",
+    "profile": {
+      "country": "ES",
+      "platform": "any",
+      "noCreditCard": true,
+      "redeemed": []
+    },
+    "scanWindow": {
+      "times": ["09:00"],
+      "warnHours": 48
+    },
+    "rules": {
+      "rankOnlyConfirmed": true,
+      "noDuplicateKey": ["issuer", "plan", "officialUrl"],
+      "archiveExpired": true,
+      "neverDropHistory": true
+    }
+  },
+  "benefits": [
+    {
+      "id": "deepgram-free-credit",
+      "name": "Deepgram $200 credit (STT / TTS / Voice API)",
+      "issuer": "Deepgram",
+      "plan": "Pay as you go · Free $200 credit",
+      "rank": "S",
+      "status": "active",
+      "value": { "verified": true, "display": "$200 de crédito, sin expiración", "amount": "$200" },
+      "officialUrl": "https://deepgram.com/pricing",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": { "risk": false, "date": null, "note": "Sin tarjeta no hay cargo automático; tras el crédito pasa a pay-as-you-go" },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "no",
+        "identity": "Cuenta nueva (email/OAuth)",
+        "region": "global",
+        "newUserOnly": true
+      },
+      "flags": { "creditCard": false, "autoRenewal": false, "identity": true, "region": false, "newUserOnly": true },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://deepgram.com/pricing", "quote": "No minimums, no expiration, and no credit card required." },
+        { "url": "https://deepgram.com/pricing", "quote": "Free $200 credit then pay-as-you-go" }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Confirmado en la página oficial de precios; sin tarjeta y sin expiración." }
+      ]
+    },
+    {
+      "id": "railway-free-plan",
+      "name": "Railway Free plan ($0/mes con $5 de crédito mensual)",
+      "issuer": "Railway",
+      "plan": "Free",
+      "rank": "S",
+      "status": "active",
+      "value": { "verified": true, "display": "$5 de crédito de uso al mes ($0/mes)", "amount": "$5/mes" },
+      "officialUrl": "https://railway.app/pricing",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": { "risk": false, "date": null, "note": "Plan gratuito permanente; sin tarjeta no hay cargos. Los servicios se duermen en reposo." },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "no",
+        "identity": "Cuenta (email/OAuth)",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": { "creditCard": false, "autoRenewal": false, "identity": true, "region": false, "newUserOnly": false },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://railway.app/pricing", "quote": "Free — $0/month with $5 of monthly usage credits. No credit card required." }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Plan Free confirmado en la página oficial; sin tarjeta." }
+      ]
+    },
+    {
+      "id": "github-copilot-free",
+      "name": "GitHub Copilot Free",
+      "issuer": "GitHub",
+      "plan": "Copilot Free",
+      "rank": "S",
+      "status": "active",
+      "value": { "verified": true, "display": "2.000 completions al mes + chat y uso de agente limitado", "amount": "2.000 completions/mes" },
+      "officialUrl": "https://github.com/features/copilot/plans",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": { "risk": false, "date": null, "note": "Plan gratuito permanente; no requiere método de pago." },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "no",
+        "identity": "Cuenta de GitHub",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": { "creditCard": false, "autoRenewal": false, "identity": true, "region": false, "newUserOnly": false },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://github.com/features/copilot/plans", "quote": "2,000 completions… per month" },
+        { "url": "https://github.com/features/copilot/plans", "quote": "No credit card required." }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Plan Copilot Free confirmado en la página oficial; sin tarjeta." }
+      ]
+    },
+    {
+      "id": "lightning-ai-free-studio",
+      "name": "Lightning AI — 1 Studio gratis 24/7",
+      "issuer": "Lightning AI",
+      "plan": "Free Studio",
+      "rank": "A",
+      "status": "active",
+      "value": { "verified": true, "display": "1 Studio gratis 24/7 (reinicio cada 4 h) · GPU-hours: unverified", "amount": "unverified (GPU-hours)" },
+      "officialUrl": "https://lightning.ai/pricing",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": { "risk": false, "date": null, "note": "Sin tarjeta ni compromiso; el Studio se reinicia cada 4 horas." },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "no",
+        "identity": "Cuenta (email/OAuth)",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": { "creditCard": false, "autoRenewal": false, "identity": true, "region": false, "newUserOnly": false },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://lightning.ai/pricing", "quote": "Run 1 Studio free 24/7*. No credit card. No commitments." }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Studio gratuito sin tarjeta confirmado; la cantidad de GPU-hours no figura en la página." }
+      ]
+    },
+    {
+      "id": "gemini-api-free-tier",
+      "name": "Gemini API — Free tier (Google AI Studio)",
+      "issuer": "Google",
+      "plan": "Gemini API Free tier",
+      "rank": "B",
+      "status": "active",
+      "value": { "verified": true, "display": "Free tier con límites por proyecto (hasta 1.500 peticiones/día citadas)", "amount": "1.500 RPD (según modelo)" },
+      "officialUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "officialUrlVerified": true,
+      "secondaryUrls": ["https://ai.google.dev/gemini-api/docs/available-regions"],
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": { "risk": false, "date": null, "note": "La facturación es opcional; el free tier no caduca. Método de pago no indicado en la página." },
+      "requirements": {
+        "country": "España incluida explícitamente en la lista de regiones disponibles",
+        "card": "unverified",
+        "identity": "Cuenta de Google",
+        "region": "España disponible",
+        "newUserOnly": false
+      },
+      "flags": { "creditCard": false, "autoRenewal": false, "identity": true, "region": false, "newUserOnly": false },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://ai.google.dev/gemini-api/docs/pricing", "quote": "Start building free of charge with generous limits" }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Free tier confirmado y España aparece en las regiones disponibles; la página no menciona tarjeta (queda como unverified)." }
+      ]
+    },
+    {
+      "id": "cloudflare-workers-ai-free",
+      "name": "Cloudflare Workers AI — asignación gratuita diaria",
+      "issuer": "Cloudflare",
+      "plan": "Workers AI Free allocation",
+      "rank": "B",
+      "status": "active",
+      "value": { "verified": true, "display": "10.000 Neurons al día, reinicio a las 00:00 UTC", "amount": "10.000 Neurons/día" },
+      "officialUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": { "risk": false, "date": null, "note": "Asignación diaria gratuita; la página consultada no indica tarjeta." },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Cuenta de Cloudflare",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": { "creditCard": false, "autoRenewal": false, "identity": true, "region": false, "newUserOnly": false },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://developers.cloudflare.com/workers-ai/platform/pricing", "quote": "10,000 Neurons per day at no charge" }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Valor confirmado en la página oficial; requisito de tarjeta no mencionado (unverified)." }
+      ]
+    },
+    {
+      "id": "cohere-trial-key",
+      "name": "Cohere Trial key (API gratuita con tope mensual)",
+      "issuer": "Cohere",
+      "plan": "Trial key",
+      "rank": "B",
+      "status": "active",
+      "value": { "verified": true, "display": "1.000 llamadas API al mes, 20 req/min", "amount": "1.000 llamadas/mes" },
+      "officialUrl": "https://docs.cohere.com/docs/rate-limits",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": { "risk": false, "date": null, "note": "Tope mensual recurrente, no caducidad de trial; la página no indica tarjeta." },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Cuenta (email/OAuth)",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": { "creditCard": false, "autoRenewal": false, "identity": true, "region": false, "newUserOnly": false },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://docs.cohere.com/docs/rate-limits", "quote": "Trial keys are free" },
+        { "url": "https://docs.cohere.com/docs/rate-limits", "quote": "limited to 1,000 API calls a month" }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Trial key gratuita confirmada en la documentación oficial; tarjeta no mencionada (unverified)." }
+      ]
+    },
+    {
+      "id": "openrouter-free-models",
+      "name": "OpenRouter — modelos :free",
+      "issuer": "OpenRouter",
+      "plan": "Modelos :free (tier sin créditos)",
+      "rank": "B",
+      "status": "active",
+      "value": { "verified": true, "display": "20 req/min y 50 req/día con menos de 10 créditos", "amount": "50 req/día" },
+      "officialUrl": "https://openrouter.ai/docs/api-reference/limits",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": { "risk": false, "date": null, "note": "Recargar crédito es opcional y solo sube el límite diario; no hay cargo automático." },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Cuenta (email/OAuth)",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": { "creditCard": false, "autoRenewal": false, "identity": true, "region": false, "newUserOnly": false },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://openrouter.ai/docs/api-reference/limits", "quote": "<10 credits all-time → 20 req/min, 50 req/day" }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Límites del tier gratuito confirmados en la documentación oficial; tarjeta no mencionada (unverified)." }
+      ]
+    },
+    {
+      "id": "supabase-free",
+      "name": "Supabase Free",
+      "issuer": "Supabase",
+      "plan": "Free",
+      "rank": "B",
+      "status": "active",
+      "value": { "verified": true, "display": "$0/mes: 500 MB de base de datos, 50.000 usuarios activos al mes", "amount": "500 MB + 50.000 MAU" },
+      "officialUrl": "https://supabase.com/pricing",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": { "risk": false, "date": null, "note": "Los proyectos se pausan tras 1 semana de inactividad; la página no indica tarjeta." },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Cuenta (email/OAuth)",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": { "creditCard": false, "autoRenewal": false, "identity": true, "region": false, "newUserOnly": false },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://supabase.com/pricing", "quote": "$0/month, 500 MB database" },
+        { "url": "https://supabase.com/pricing", "quote": "50,000 monthly active users" }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Plan Free confirmado en la página oficial; tarjeta no mencionada (unverified)." }
+      ]
+    },
+    {
+      "id": "vercel-hobby",
+      "name": "Vercel Hobby",
+      "issuer": "Vercel",
+      "plan": "Hobby",
+      "rank": "B",
+      "status": "active",
+      "value": { "verified": true, "display": "Gratis: 100 GB de transferencia, 1M peticiones CDN al mes (uso personal no comercial)", "amount": "100 GB + 1M req/mes" },
+      "officialUrl": "https://vercel.com/docs/plans/hobby",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": { "risk": false, "date": null, "note": "Plan gratuito; uso personal no comercial. La página no indica tarjeta." },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Cuenta (email/OAuth)",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": { "creditCard": false, "autoRenewal": false, "identity": true, "region": false, "newUserOnly": false },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://vercel.com/docs/plans/hobby", "quote": "The Hobby plan is free" }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Plan Hobby confirmado en la documentación oficial; tarjeta no mencionada (unverified)." }
+      ]
+    },
+    {
+      "id": "google-colab-free",
+      "name": "Google Colab — GPU/TPU gratuitas (cuota variable)",
+      "issuer": "Google",
+      "plan": "Colab Free",
+      "rank": "C",
+      "status": "active",
+      "value": { "verified": false, "display": "unverified (sin cuota fija publicada; fluctúa)", "amount": "unverified" },
+      "officialUrl": "https://research.google.com/colaboratory/faq.html",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": { "risk": false, "date": null, "note": "Acceso gratuito sin cuota garantizada; la página no indica tarjeta." },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Cuenta de Google",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": { "creditCard": false, "autoRenewal": false, "identity": true, "region": false, "newUserOnly": false },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://research.google.com/colaboratory/faq.html", "quote": "free of charge access to computing resources, including GPUs and TPUs" }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Acceso gratuito confirmado; la cuota concreta de GPU/TPU no está publicada (unverified) → rank C." }
+      ]
+    },
+    {
+      "id": "eu-org-free-subdomain",
+      "name": "Subdominio gratuito *.eu.org",
+      "issuer": "EU.org",
+      "plan": "Free subdomain registration",
+      "rank": "C",
+      "status": "active",
+      "value": { "verified": true, "display": "Subdominio gratis *.eu.org (aprobación manual)", "amount": "subdominio gratuito" },
+      "officialUrl": "https://nic.eu.org",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": { "risk": false, "date": null, "note": "Registro por formulario con aprobación manual; sin tarjeta en la página." },
+      "requirements": {
+        "country": "Mundial",
+        "card": "unverified",
+        "identity": "Formulario de solicitud (aprobación manual)",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": { "creditCard": false, "autoRenewal": false, "identity": true, "region": false, "newUserOnly": false },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://nic.eu.org", "quote": "free subdomain registration" }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Subdominio gratuito confirmado; no es un dominio de nivel superior y requiere aprobación manual → rank C." }
+      ]
+    },
+    {
+      "id": "alibaba-bailian-intl-free-quota",
+      "name": "Alibaba Cloud Bailian (Model Studio, Singapur) — cuota gratuita de nuevo usuario",
+      "issuer": "Alibaba Cloud (internacional)",
+      "plan": "Model Studio · 新人免费额度 (Singapur)",
+      "rank": "B",
+      "status": "active",
+      "value": { "verified": true, "display": "Cuota gratuita por modelo (~1M tokens por modelo), válida 90 días desde la activación", "amount": "~1M tokens/modelo" },
+      "officialUrl": "https://www.alibabacloud.com/help/zh/model-studio/new-free-quota",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "validity": "90 días desde la activación; sin renovación ni reposición",
+      "autoRenewal": { "risk": true, "date": null, "note": "Al agotar la cuota pasa a pago por uso; activar «免费额度用完即停» (parar al agotar) justo después de abrir" },
+      "requirements": {
+        "country": "Cuenta internacional (región Singapur); sin 实名认证 china",
+        "card": "unverified",
+        "identity": "Verificación de móvil (完善信息)",
+        "region": "Singapur (cuenta internacional)",
+        "newUserOnly": true
+      },
+      "flags": { "creditCard": false, "autoRenewal": true, "identity": true, "region": true, "newUserOnly": true },
+      "sourceLang": "zh",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://www.alibabacloud.com/help/zh/model-studio/new-free-quota", "quote": "当您首次开通阿里云百炼（新加坡地域）时，平台会自动为您发放各模型的新人专属免费额度" },
+        { "url": "https://www.alibabacloud.com/help/zh/model-studio/new-free-quota", "quote": "每个模型均有独立的免费额度（通常为 100 万 Token）" }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Cuota de nuevo usuario confirmada en la documentación oficial (sitio internacional, Singapur). Sin tarjeta mencionada (unverified) y con riesgo de pago por uso al agotar la cuota → rank B." }
+      ]
+    },
+    {
+      "id": "zhipu-bigmodel-new-user-pack",
+      "name": "Zhipu BigModel — paquete de 20M tokens para nuevos usuarios",
+      "issuer": "Zhipu AI (智谱)",
+      "plan": "新用户专享 2000万 tokens 体验包",
+      "rank": "C",
+      "status": "active",
+      "value": { "verified": true, "display": "20M tokens de regalo (paquete de bienvenida para nuevos usuarios)", "amount": "20M tokens" },
+      "officialUrl": "https://bigmodel.cn/usercenter/auth",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "validity": "30 días (unverified: dato de fuente secundaria)",
+      "autoRenewal": { "risk": false, "date": null, "note": "Sin tarjeta según fuente secundaria; riesgo de cargo no confirmado" },
+      "requirements": {
+        "country": "China; acceso desde España unverified (posible requisito +86)",
+        "card": "unverified",
+        "identity": "Teléfono / posible 实名认证 (unverified)",
+        "region": "China (probable)",
+        "newUserOnly": true
+      },
+      "flags": { "creditCard": false, "autoRenewal": false, "identity": true, "region": true, "newUserOnly": true },
+      "sourceLang": "zh",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        { "url": "https://bigmodel.cn/usercenter/auth", "quote": "新用户免费赠送专享 2000万 tokens体验包！" }
+      ],
+      "history": [
+        { "date": "2026-12-27", "event": "discovered", "note": "Regalo confirmado en la página oficial de acceso (extraído vía búsqueda; la página es JS-rendered). Disponibilidad real desde España sin +86 sin verificar → rank C." }
+      ]
+    }
+  ]
+}
