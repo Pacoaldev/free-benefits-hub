@@ -7,7 +7,7 @@
       "country": "ES",
       "platform": "any",
       "noCreditCard": true,
-      "redeemed": ["github-copilot-free", "cloudflare-workers-ai-free", "openrouter-free-models", "supabase-free", "railway-free-plan", "vercel-hobby"],
+      "redeemed": ["github-copilot-free", "cloudflare-workers-ai-free", "openrouter-free-models", "supabase-free", "railway-free-plan", "vercel-hobby", "github-student-developer-pack", "jetbrains-student-pack"],
       "studentVerification": true,
       "sheerId": true
     },
@@ -477,7 +477,7 @@
       "issuer": "GitHub",
       "plan": "Student Developer Pack",
       "rank": "B",
-      "status": "active",
+      "status": "redeemed",
       "value": {
         "verified": true,
         "display": "Pack: GitHub Pro, Copilot Student, Azure $100, JetBrains, Notion+AI, Heroku $13/mes 24 meses, Datadog Pro 2 años, Termius, dominios...",
@@ -525,7 +525,8 @@
           "date": "2026-12-27",
           "event": "discovered",
           "note": "Pack confirmado en la página oficial; verificación de estudiante y elegibilidad sin restricción para España. La página no declara 'sin tarjeta' para el pack completo (unverified) → rank B."
-        }
+        },
+        { "date": "2026-12-27", "event": "redeemed", "note": "Solicitado ya por el usuario" }
       ]
     },
     {
@@ -648,7 +649,7 @@
       "issuer": "JetBrains",
       "plan": "Student Pack",
       "rank": "B",
-      "status": "active",
+      "status": "redeemed",
       "value": {
         "verified": true,
         "display": "Suscripción gratuita a IDEs JetBrains para estudiantes, renovable anualmente",
@@ -692,7 +693,8 @@
           "date": "2026-12-27",
           "event": "discovered",
           "note": "Confirmado vía índice de búsqueda de la página oficial (página con JS/403 al fetcher). Sin tarjeta declarada (unverified) → rank B."
-        }
+        },
+        { "date": "2026-12-27", "event": "redeemed", "note": "Solicitado ya por el usuario" }
       ]
     },
     {
