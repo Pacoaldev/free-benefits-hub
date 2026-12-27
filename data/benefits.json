@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "lastScan": "2026-12-27T17:55:00Z",
+    "lastScan": "2026-12-27T18:20:03Z",
     "lastReport": "reports/2026-12-27.md",
     "profile": {
       "country": "ES",
@@ -469,6 +469,613 @@
       ],
       "history": [
         { "date": "2026-12-27", "event": "discovered", "note": "Regalo confirmado en la página oficial de acceso (extraído vía búsqueda; la página es JS-rendered). Disponibilidad real desde España sin +86 sin verificar → rank C." }
+      ]
+    },
+    {
+      "id": "github-student-developer-pack",
+      "name": "GitHub Student Developer Pack",
+      "issuer": "GitHub",
+      "plan": "Student Developer Pack",
+      "rank": "B",
+      "status": "active",
+      "value": {
+        "verified": true,
+        "display": "Pack: GitHub Pro, Copilot Student, Azure $100, JetBrains, Notion+AI, Heroku $13/mes 24 meses, Datadog Pro 2 años, Termius, dominios...",
+        "amount": "pack de múltiples ofertas"
+      },
+      "officialUrl": "https://education.github.com/pack",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "validity": "Mientras mantengas la condición de estudiante verificado (renovación por oferta)",
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "Sin tarjeta; las ofertas del pack se verifican de nuevo mientras seas estudiante"
+      },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Verificación de estudiante: email escolar y/o justificante de matrícula (documento fechado)",
+        "region": "global",
+        "newUserOnly": true
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": true,
+        "studentVerification": true
+      },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://education.github.com/pack",
+          "quote": "If you're a student aged 13+ and enrolled in a degree or diploma-granting course of study… All you need is a school-issued email address and/or official, dated proof of enrollment."
+        },
+        {
+          "url": "https://education.github.com/pack",
+          "quote": "no credit card required"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "discovered",
+          "note": "Pack confirmado en la página oficial; verificación de estudiante y elegibilidad sin restricción para España. La página no declara 'sin tarjeta' para el pack completo (unverified) → rank B."
+        }
+      ]
+    },
+    {
+      "id": "github-copilot-student",
+      "name": "GitHub Copilot Student (plan para estudiantes verificados)",
+      "issuer": "GitHub",
+      "plan": "Copilot Student",
+      "rank": "S",
+      "status": "active",
+      "value": {
+        "verified": true,
+        "display": "Completions ilimitadas + asignación de GitHub AI Credits + chat y uso de agente limitado (valor ~$10/mes)",
+        "amount": "~$10/mes"
+      },
+      "officialUrl": "https://github.com/features/copilot",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "validity": "Mientras mantengas la condición de estudiante verificado",
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "Sin tarjeta ni cargo automático; se pierde al dejar de ser estudiante verificado"
+      },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "no",
+        "identity": "Verificación de estudiante (plan Copilot Student)",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": false,
+        "studentVerification": true
+      },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://github.com/features/copilot",
+          "quote": "No credit card required. Verified students have access to the GitHub Copilot Student plan."
+        },
+        {
+          "url": "https://github.com/features/copilot",
+          "quote": "unlimited code completions and an allowance of GitHub AI Credits, plus limited chat and agent usage"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "discovered",
+          "note": "Plan Copilot Student confirmado en la página oficial; sin tarjeta (explícito). Requiere ser estudiante verificado → rank S."
+        }
+      ]
+    },
+    {
+      "id": "microsoft-azure-for-students",
+      "name": "Microsoft Azure for Students ($100 de crédito)",
+      "issuer": "Microsoft",
+      "plan": "Azure for Students",
+      "rank": "A",
+      "status": "active",
+      "value": {
+        "verified": true,
+        "display": "$100 de crédito válidos 12 meses en la mayoría de productos Azure",
+        "amount": "$100 / 12 meses"
+      },
+      "officialUrl": "https://azure.microsoft.com/en-us/free/students",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "validity": "12 meses desde la activación; renovable tras un año si sigues siendo estudiante (avisos por email; sin tarjeta se cancela, no se cobra)",
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "Al no renovar, la suscripción se cancela sin cargo; no hay auto-charge"
+      },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "no",
+        "identity": "Verificación de estudiante con el email de la organización académica",
+        "region": "global",
+        "newUserOnly": true
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": true,
+        "studentVerification": true
+      },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://azure.microsoft.com/en-us/free/students",
+          "quote": "Free (no credit card required) with a $100 credit, which can be used within 12 months on most Azure products."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/education-hub/faq",
+          "quote": "You must verify your academic status through your organization's email address."
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "discovered",
+          "note": "Confirmado en la web oficial y FAQ de Microsoft Learn; sin tarjeta (explícito), España sin restricción. Crédito de 12 meses → rank A."
+        }
+      ]
+    },
+    {
+      "id": "jetbrains-student-pack",
+      "name": "JetBrains Student Pack (licencias educativas + AI)",
+      "issuer": "JetBrains",
+      "plan": "Student Pack",
+      "rank": "B",
+      "status": "active",
+      "value": {
+        "verified": true,
+        "display": "Suscripción gratuita a IDEs JetBrains para estudiantes, renovable anualmente",
+        "amount": "suscripción gratuita renovable"
+      },
+      "officialUrl": "https://www.jetbrains.com/academy/student-pack/",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "validity": "Renovable anualmente mientras seas estudiante (aviso 2 semanas antes de expirar)",
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "Renovación anual controlada; la página no indica tarjeta"
+      },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Verificación de estudiante: email universitario, tarjeta ISIC/ITIC o cuenta GitHub Student Developer Pack",
+        "region": "global",
+        "newUserOnly": true
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": true,
+        "studentVerification": true
+      },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://www.jetbrains.com/academy/student-pack/",
+          "quote": "A free subscription for students, to be renewed annually."
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "discovered",
+          "note": "Confirmado vía índice de búsqueda de la página oficial (página con JS/403 al fetcher). Sin tarjeta declarada (unverified) → rank B."
+        }
+      ]
+    },
+    {
+      "id": "figma-education",
+      "name": "Figma Education (Professional gratis + AI toolkit)",
+      "issuer": "Figma",
+      "plan": "Education (students)",
+      "rank": "B",
+      "status": "active",
+      "value": {
+        "verified": true,
+        "display": "Figma y FigJam 100% gratis para estudiantes + acceso al AI toolkit (incl. Figma Make)",
+        "amount": "plan Professional gratis"
+      },
+      "officialUrl": "https://www.figma.com/education/",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "validity": "Mientras se mantenga la condición de estudiante (cadencia de renovación no indicada)",
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "Plan educativo gratuito; la página no indica tarjeta"
+      },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Verificación de estado educativo en figma.com/education/apply (proveedor no indicado en la página)",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": false,
+        "studentVerification": true
+      },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://www.figma.com/education/",
+          "quote": "Figma & FigJam are 100% free for students, educators and schools. No freemium or hidden upgrades, ever."
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "discovered",
+          "note": "Confirmado en la página oficial; España sin restricción; tarjeta no declarada (unverified) → rank B."
+        }
+      ]
+    },
+    {
+      "id": "autodesk-education-sheerid",
+      "name": "Autodesk Education plan (Fusion, Maya…) con verificación SheerID",
+      "issuer": "Autodesk",
+      "plan": "Education plan (student)",
+      "rank": "B",
+      "status": "active",
+      "value": {
+        "verified": true,
+        "display": "Acceso gratuito de 1 año a software Autodesk (single-user), renovable anualmente",
+        "amount": "1 año renovable"
+      },
+      "officialUrl": "https://www.autodesk.com/support/account/education/students-educators/overview",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "validity": "1 año, renovable anualmente mientras cumpla los requisitos",
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "Renovación anual bajo verificación; sin tarjeta declarada en las páginas consultadas"
+      },
+      "requirements": {
+        "country": "España incluida en «resto del mundo» (13+ años)",
+        "card": "unverified",
+        "identity": "Verificación de estudiante con SheerID",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": false,
+        "studentVerification": true
+      },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://verify.sheerid.com/autodesk-student-faq/",
+          "quote": "Students age 14 or older located in China or South Korea, or age 13 or older in the rest of the world"
+        },
+        {
+          "url": "https://www.autodesk.com/support/account/education/students-educators/overview",
+          "quote": "free one-year, single-user access to Autodesk software… renewable annually as long as you are eligible."
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "discovered",
+          "note": "SheerID confirmado como proveedor (FAQ oficial de SheerID) y España incluida en «resto del mundo». Página de Autodesk con 403 al fetcher (contenido vía índice de búsqueda). Tarjeta no declarada (unverified) → rank B."
+        }
+      ]
+    },
+    {
+      "id": "notion-education",
+      "name": "Notion Education plan + AI (estudiantes)",
+      "issuer": "Notion",
+      "plan": "Education + AI responses",
+      "rank": "B",
+      "status": "active",
+      "value": {
+        "verified": true,
+        "display": "Plan Notion Education gratis + respuestas de AI adicionales",
+        "amount": "plan Education + AI"
+      },
+      "officialUrl": "https://www.notion.com/help/notion-for-education",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "validity": "Mientras seas estudiante en una institución acreditada",
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "Se reclama desde Ajustes → Upgrade → Get free education plan; sin tarjeta declarada"
+      },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Email escolar válido (qualifying school email)",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": false,
+        "studentVerification": true
+      },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://www.notion.com/help/notion-for-education",
+          "quote": "a qualifying school email"
+        },
+        {
+          "url": "https://education.github.com/pack",
+          "quote": "Everything in the Notion Education plan with additional AI responses."
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "discovered",
+          "note": "Confirmado vía índice de búsqueda de la ayuda oficial (página JS). Sin tarjeta declarada (unverified) → rank B."
+        }
+      ]
+    },
+    {
+      "id": "student-pack-domains",
+      "name": "Dominios gratis vía GitHub Student Pack (Namecheap .me, .TECH, Name.com)",
+      "issuer": "Namecheap / .TECH / Name.com",
+      "plan": "Student Pack domains",
+      "rank": "C",
+      "status": "active",
+      "value": {
+        "verified": true,
+        "display": "Namecheap: .me 1 año + 1 certificado SSL; .TECH: 1 dominio estándar 1 año; Name.com: 1 dominio entre 25+ extensiones",
+        "amount": "1 dominio/año por proveedor"
+      },
+      "officialUrl": "https://education.github.com/pack",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "validity": "1 año por dominio; requiere mantener el GitHub Student Pack",
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "Renovación del dominio tras el año es opcional y de pago voluntario; sin cargo automático con tarjeta no registrada"
+      },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Verificación de estudiante vía GitHub Student Developer Pack",
+        "region": "global",
+        "newUserOnly": true
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": true,
+        "studentVerification": true
+      },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://education.github.com/pack",
+          "quote": "1 year domain name registration on the .me TLD"
+        },
+        {
+          "url": "https://education.github.com/pack",
+          "quote": "One standard .TECH domain free for 1 year"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "discovered",
+          "note": "Confirmado en la página oficial del Student Pack; tarjeta no declarada (unverified) → rank C."
+        }
+      ]
+    },
+    {
+      "id": "datadog-student-pack",
+      "name": "Datadog Pro gratis 2 años (vía GitHub Student Pack)",
+      "issuer": "Datadog",
+      "plan": "Pro Account (Student Pack)",
+      "rank": "B",
+      "status": "active",
+      "value": {
+        "verified": true,
+        "display": "Cuenta Pro con 10 servidores, gratis 2 años",
+        "amount": "2 años, 10 servidores"
+      },
+      "officialUrl": "https://education.github.com/pack",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "validity": "2 años desde la activación",
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "Sin tarjeta declarada; al terminar los 2 años no continúa automáticamente"
+      },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Verificación de estudiante vía GitHub Student Developer Pack",
+        "region": "global",
+        "newUserOnly": true
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": true,
+        "studentVerification": true
+      },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://education.github.com/pack",
+          "quote": "Pro Account, including 10 servers. Free for 2 years."
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "discovered",
+          "note": "Confirmado en la página oficial del pack; tarjeta no declarada (unverified) → rank B."
+        }
+      ]
+    },
+    {
+      "id": "heroku-student-pack",
+      "name": "Heroku $13/mes de crédito durante 24 meses (vía GitHub Student Pack)",
+      "issuer": "Heroku",
+      "plan": "Student Pack credit",
+      "rank": "B",
+      "status": "active",
+      "value": {
+        "verified": true,
+        "display": "$13 de crédito al mes durante 24 meses",
+        "amount": "$13/mes · 24 meses"
+      },
+      "officialUrl": "https://education.github.com/pack",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "validity": "24 meses desde la activación",
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "Sin tarjeta declarada; al terminar los 24 meses no hay cargo automático"
+      },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Verificación de estudiante vía GitHub Student Developer Pack",
+        "region": "global",
+        "newUserOnly": true
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": true,
+        "studentVerification": true
+      },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://education.github.com/pack",
+          "quote": "credit of $13 USD per month for 24 months"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "discovered",
+          "note": "Confirmado en la página oficial del pack; tarjeta no declarada (unverified) → rank B."
+        }
+      ]
+    },
+    {
+      "id": "termius-student-pack",
+      "name": "Termius Pro y Team gratis mientras seas estudiante (vía GitHub Student Pack)",
+      "issuer": "Termius",
+      "plan": "Student Pack Pro/Team",
+      "rank": "C",
+      "status": "active",
+      "value": {
+        "verified": true,
+        "display": "Acceso gratis a todas las funciones Termius Pro y Termius Team",
+        "amount": "Pro + Team gratis"
+      },
+      "officialUrl": "https://education.github.com/pack",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "validity": "Mientras seas estudiante (requiere GitHub Student Pack activo)",
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "Sin tarjeta declarada; no hay cargo automático"
+      },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "unverified",
+        "identity": "Verificación de estudiante vía GitHub Student Developer Pack",
+        "region": "global",
+        "newUserOnly": true
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": true,
+        "studentVerification": true
+      },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "evidence": [
+        {
+          "url": "https://education.github.com/pack",
+          "quote": "Free access to all Termius Pro and Termius Team features, while you're a student."
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "discovered",
+          "note": "Confirmado en la página oficial del pack; tarjeta no declarada (unverified) → rank C."
+        }
       ]
     }
   ]
