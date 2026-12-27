@@ -30,6 +30,18 @@ Today · S-Tier Highlights · Expiring Soon · Permanently Free · Already Redee
 - Lo caducado se archiva (`status: "archived"`) y **nunca se borra el historial**.
 - `rank` S/A/B/C mide valor real teniendo en cuenta los requisitos, no el marketing.
 - Aviso obligatorio si algo caduca o se renueva en las próximas 48 h.
+- **Verificación de estudiante / SheerID:** las ofertas que exigen estudiante o SheerID se incluyen si son accesibles y válidas en España y no piden tarjeta. Se registra el proveedor (`SheerID`, email escolar, ISIC…), la elegibilidad de España, la caducidad/renovación y el flag `studentVerification` (chip «Estudiante / SheerID»).
+
+## Marcar una oferta como solicitada o canjeada
+
+Edita su entrada en `data/benefits.json`:
+
+- `"status": "collected"` → se mueve a **My Collection** (solicitada/guardada).
+- `"status": "redeemed"` → se mueve a **Already Redeemed** (usada/canjeada).
+
+Añade siempre una línea a `history` del beneficio, por ejemplo
+`{ "date": "YYYY-MM-DD", "event": "redeemed", "note": "Canjeado" }`,
+y borra el id de `meta.profile.redeemed` si ya no aplica. Un beneficio canjeado o solicitado desaparece de Today, S-Tier, Expiring y Permanent.
 
 ## Publicar de nuevo
 

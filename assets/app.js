@@ -62,6 +62,14 @@
     return "unverified";
   }
 
+  function isStudentVerified(b) {
+    var f = b.flags || {};
+    var r = b.requirements || {};
+    if (f.studentVerification === true) return true;
+    var text = [r.identity, r.verification, f.identity].filter(Boolean).join(" ").toLowerCase();
+    return /sheerid|estudiante|student|educac|school|universi|isic/.test(text);
+  }
+
   function flagsOf(b) {
     var f = b.flags || {};
     var r = b.requirements || {};
@@ -136,6 +144,7 @@
     if (flags.identity) chips.appendChild(el("span", { className: "chip warn", text: "Identidad" }));
     if (flags.region) chips.appendChild(el("span", { className: "chip info", text: "Región: " + ((b.requirements || {}).region || "restringida") }));
     if (flags.newUserOnly) chips.appendChild(el("span", { className: "chip info", text: "Solo nuevos" }));
+    if (isStudentVerified(b)) chips.appendChild(el("span", { className: "chip info", text: "Estudiante / SheerID" }));
     if (b.status === "archived") chips.appendChild(el("span", { className: "chip", text: "Archivado" }));
 
     var req = b.requirements || {};
@@ -169,18 +178,21 @@
     return el("article", { className: classes, id: "card-" + b.id }, kids);
   }
 
+  function isRedeemed(b) { return b.status === "redeemed" || b.redeemed === true; }
+  function isCollected(b) { return b.status === "collected" || b.collected === true; }
+
   function sectionList(key, all, meta) {
     var scanDay = (meta.lastScan || "").slice(0, 10);
     return all.filter(function (b) {
       var d = daysUntil(b.deadline);
-      var active = b.status !== "archived";
+      var active = b.status !== "archived" && !isRedeemed(b) && !isCollected(b);
       switch (key) {
         case "today": return active && (String(b.lastChecked || "").slice(0, 10) === scanDay || String(b.firstSeen || "").slice(0, 10) === scanDay);
         case "stier": return active && b.rank === "S";
         case "expiring": return active && ((d !== null && d >= 0 && d <= 30) || isUrgent(b));
-        case "permanent": return active && !b.deadline && !b.validity && b.status !== "redeemed" && b.status !== "collected";
-        case "redeemed": return b.status === "redeemed" || b.redeemed === true;
-        case "collection": return b.status === "collected" || b.collected === true;
+        case "permanent": return active && !b.deadline && !b.validity;
+        case "redeemed": return isRedeemed(b);
+        case "collection": return isCollected(b);
         case "archived": return b.status === "archived";
       }
       return false;
@@ -191,21 +203,21 @@
     var out = [];
     var scanDay = (meta.lastScan || "").slice(0, 10);
     all.forEach(function (b) {
-      if (b.status === "archived") return;
+      if (b.status === "archived" || isRedeemed(b) || isCollected(b)) return;
       if (b.rank === "S" && (String(b.firstSeen || "").slice(0, 10) === scanDay)) {
         out.push(el("div", null, [el("strong", { text: "S-tier nuevo: " }), b.name + " — " + (b.officialUrl || "")]));
       }
     });
     all.forEach(function (b) {
       var d = daysUntil(b.deadline);
-      if (b.status !== "archived" && d !== null && d >= 0 && d <= 2) {
+      if (b.status !== "archived" && !isRedeemed(b) && !isCollected(b) && d !== null && d >= 0 && d <= 2) {
         out.push(el("div", null, [el("strong", { text: "Caduca en <48h: " }), b.name + " — " + countdownLabel(d)]));
       }
       var rd = daysUntil(b.autoRenewal && b.autoRenewal.date);
-      if (b.status !== "archived" && rd !== null && rd >= 0 && rd <= 2 && b.autoRenewal && b.autoRenewal.risk) {
+      if (b.status !== "archived" && !isRedeemed(b) && !isCollected(b) && rd !== null && rd >= 0 && rd <= 2 && b.autoRenewal && b.autoRenewal.risk) {
         out.push(el("div", null, [el("strong", { text: "Riesgo de cargo en <48h: " }), b.name + " — renueva el " + b.autoRenewal.date.slice(0, 10)]));
       }
-      if (b.status !== "archived" && b.autoRenewal && b.autoRenewal.risk) {
+      if (b.status !== "archived" && !isRedeemed(b) && !isCollected(b) && b.autoRenewal && b.autoRenewal.risk) {
         out.push(el("div", null, [el("strong", { text: "Riesgo de cargo: " }), b.name + " — " + (b.autoRenewal.note || "revisa la renovación automática")]));
       }
     });
@@ -229,6 +241,7 @@
     [
       "País: " + (p.country || "ES"),
       "Sin tarjeta de crédito",
+      "Acepta estudiante / SheerID",
       "Sin canjes todavía",
       "Escaneo: " + (meta.lastScan || "unverified")
     ].forEach(function (t) { profileBox.appendChild(el("span", { text: t })); });
