@@ -1,8 +1,8 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "lastScan": "2026-12-28T21:12:10Z",
-    "lastReport": "reports/2026-12-28.md",
+    "lastScan": "2026-12-30T08:30:00Z",
+    "lastReport": "reports/2026-12-30.md",
     "profile": {
       "country": "ES",
       "platform": "any",
@@ -80,7 +80,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-28",
+      "lastChecked": "2026-12-30",
       "evidence": [
         {
           "url": "https://deepgram.com/pricing",
@@ -89,10 +89,6 @@
         {
           "url": "https://deepgram.com/pricing",
           "quote": "Free $200 credit then pay-as-you-go"
-        },
-        {
-          "url": "https://deepgram.com/pricing",
-          "quote": "No credit card is required to start."
         }
       ],
       "history": [
@@ -105,6 +101,11 @@
           "date": "2026-12-28",
           "event": "rechecked",
           "note": "Confirmado en pricing: «No credit card is required to start» y crédito de $200 sin expiración."
+        },
+        {
+          "date": "2026-12-30",
+          "event": "rechecked",
+          "note": "Pricing releído hoy: «No minimums, no expiration, and no credit card required» + «Free $200 credit». Sigue S."
         }
       ]
     },
@@ -235,7 +236,7 @@
       "status": "active",
       "value": {
         "verified": true,
-        "display": "1 Studio gratis 24/7 (reinicio cada 4 h) · GPU-hours: unverified",
+        "display": "1 Studio gratis 24/7 (se reinicia cada 4 h) · plan Free $0: hasta 2 asientos, 2 GPU concurrentes, 50 GB de almacenamiento",
         "amount": "unverified (GPU-hours)"
       },
       "officialUrl": "https://lightning.ai/pricing",
@@ -263,11 +264,19 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-28",
+      "lastChecked": "2026-12-30",
       "evidence": [
         {
           "url": "https://lightning.ai/pricing",
-          "quote": "Run 1 Studio free 24/7*. No credit card. No commitments."
+          "quote": "Run 1 Studio free 24/7. No credit card. No commitments."
+        },
+        {
+          "url": "https://lightning.ai/pricing",
+          "quote": "*Free Studios run 24/7 but require restart every 4 hours."
+        },
+        {
+          "url": "https://lightning.ai/pricing",
+          "quote": "Free $0 ... Up to 2 seats · Up to 2 concurrent GPUs · 50GB of persistent storage"
         }
       ],
       "history": [
@@ -280,6 +289,11 @@
           "date": "2026-12-28",
           "event": "rechecked",
           "note": "Confirmado en pricing: «Run 1 Studio free 24/7. No credit card. No commitments.»."
+        },
+        {
+          "date": "2026-12-30",
+          "event": "rechecked",
+          "note": "Confirmado en pricing: «Run 1 Studio free 24/7. No credit card. No commitments», plan Free $0 con 2 asientos / 2 GPU concurrentes / 50 GB."
         }
       ]
     },
@@ -323,15 +337,15 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-28",
+      "lastChecked": "2026-12-30",
       "evidence": [
         {
           "url": "https://ai.google.dev/gemini-api/docs/pricing",
-          "quote": "Start building free of charge with generous limits"
+          "quote": "Standard | Feature | Free Tier | Paid Tier, per 1M tokens in USD"
         },
         {
-          "url": "https://ai.google.dev/gemini-api/docs/rate-limits",
-          "quote": "Free** | Active project or free trial"
+          "url": "https://ai.google.dev/gemini-api/docs/pricing",
+          "quote": "Gemini Carbon is not available on the Free tier."
         }
       ],
       "history": [
@@ -344,6 +358,11 @@
           "date": "2026-12-28",
           "event": "rechecked",
           "note": "Docs de rate limits siguen documentando el nivel Free con proyecto activo; sin cambios en la cuota publicada."
+        },
+        {
+          "date": "2026-12-30",
+          "event": "rechecked",
+          "note": "La tabla de precios sigue documentando columna «Free Tier»; aviso nuevo: el modelo Gemini Carbon no está disponible en el nivel gratuito."
         }
       ]
     },
@@ -979,15 +998,11 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-28",
+      "lastChecked": "2026-12-30",
       "evidence": [
         {
           "url": "https://github.com/features/copilot",
           "quote": "No credit card required. Verified students have access to the GitHub Copilot Student plan."
-        },
-        {
-          "url": "https://github.com/features/copilot",
-          "quote": "unlimited code completions and an allowance of GitHub AI Credits, plus limited chat and agent usage"
         }
       ],
       "history": [
@@ -1000,6 +1015,11 @@
           "date": "2026-12-28",
           "event": "rechecked",
           "note": "Confirmado en la página oficial de planes: «No credit card required. Verified students have access to the GitHub Copilot Student plan.»."
+        },
+        {
+          "date": "2026-12-30",
+          "event": "rechecked",
+          "note": "Página de planes releída: «No credit card required. Verified students have access to the GitHub Copilot Student plan»."
         }
       ]
     },
@@ -1041,15 +1061,11 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-28",
+      "lastChecked": "2026-12-30",
       "evidence": [
         {
           "url": "https://azure.microsoft.com/en-us/free/students",
           "quote": "Free (no credit card required) with a $100 credit, which can be used within 12 months on most Azure products."
-        },
-        {
-          "url": "https://learn.microsoft.com/en-us/azure/education-hub/faq",
-          "quote": "You must verify your academic status through your organization's email address."
         }
       ],
       "history": [
@@ -1062,6 +1078,11 @@
           "date": "2026-12-28",
           "event": "rechecked",
           "note": "Confirmado en la página oficial: «Free (no credit card required) with a $100 credit, which can be used within 12 months on most Azure products.»."
+        },
+        {
+          "date": "2026-12-30",
+          "event": "rechecked",
+          "note": "Confirmado: «Free (no credit card required) with a $100 credit… within 12 months»."
         }
       ]
     },
@@ -1161,15 +1182,15 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-28",
+      "lastChecked": "2026-12-30",
       "evidence": [
         {
           "url": "https://www.figma.com/education/",
-          "quote": "Figma & FigJam are 100% free for students, educators and schools. No freemium or hidden upgrades, ever."
+          "quote": "signing up for our free Education Plan ... verifying their education status ... This will give you free access to the Figma Professional tier."
         },
         {
           "url": "https://www.figma.com/education/",
-          "quote": "free Figma for Education account"
+          "quote": "Figma & FigJam are 100% free for students, educators and schools."
         }
       ],
       "history": [
@@ -1182,6 +1203,11 @@
           "date": "2026-12-28",
           "event": "rechecked",
           "note": "Confirmado en figma.com/education: cuenta Education gratis con acceso a la capa Professional tras verificar el estado educativo."
+        },
+        {
+          "date": "2026-12-30",
+          "event": "rechecked",
+          "note": "Confirmado en la página de educación: plan Education gratuito con nivel Professional tras verificar el estatus educativo."
         }
       ]
     },
@@ -1561,15 +1587,15 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-28",
-      "lastChecked": "2026-12-28",
+      "lastChecked": "2026-12-30",
       "evidence": [
         {
           "url": "https://antigravity.google/pricing",
-          "quote": "Start building for free, scale daily agent workflows with Google AI Pro or Ultra, or deploy organization-wide on Google Cloud."
+          "quote": "## For individuals $0/month"
         },
         {
-          "url": "https://antigravity.google/docs/plans",
-          "quote": "Free and Google AI Plus — Weekly rate limit — Gemini Helium and Gemini Hydrogen — AI credit overages: Not available"
+          "url": "https://antigravity.google/pricing",
+          "quote": "Run Antigravity as your daily driver across every surface with our highest quotas and flagship Gemini Neon and Gemini Carbon models."
         }
       ],
       "history": [
@@ -1577,6 +1603,11 @@
           "date": "2026-12-28",
           "event": "discovered",
           "note": "Plan Free confirmado en la página oficial de precios y en docs/plans (cuota semanal, modelos Helium/Hydrogen). Límites numéricos no publicados → rank B. Requisito de tarjeta no mencionado en la página → unverified."
+        },
+        {
+          "date": "2026-12-30",
+          "event": "rechecked",
+          "note": "Confirmado el plan «For individuals $0/month»; los modelos citados en la página pasan a llamarse Gemini Neon y Gemini Carbon (antes Helium/Hydrogen)."
         }
       ]
     },
@@ -1644,12 +1675,12 @@
       "rank": "C",
       "status": "active",
       "value": {
-        "verified": true,
-        "display": "Plan Free $0/mes: peticiones de chat limitadas y peticiones limitadas del agente Grok Build + funciones de X (postear, responder, seguir)",
+        "verified": false,
+        "display": null,
         "amount": "$0/mes"
       },
-      "officialUrl": "https://cursor.com/pricing",
-      "officialUrlVerified": true,
+      "officialUrl": "https://grok.com/plans",
+      "officialUrlVerified": false,
       "deadline": null,
       "permanent": true,
       "autoRenewal": {
@@ -1674,17 +1705,17 @@
       "sourceLang": "en",
       "firstSeen": "2026-12-28",
       "lastChecked": "2026-12-28",
-      "evidence": [
-        {
-          "url": "https://cursor.com/pricing",
-          "quote": "Free $0/month — Get started — Limited AI usage — Limited Chat requests — Limited Grok Build agent requests"
-        }
-      ],
+      "evidence": [],
       "history": [
         {
           "date": "2026-12-28",
           "event": "discovered",
           "note": "La página de precios (cursor.com/pricing sirve hoy los planes de Grok) lista el plan Free $0 con chat y agente limitados. Requisito de tarjeta no mencionado → unverified."
+        },
+        {
+          "date": "2026-12-30",
+          "event": "recheck-failed",
+          "note": "No se pudo releer la fuente oficial hoy (grok.com/plans es JS; x.ai/pricing devuelve 403). Detectado que la URL guardada el 2026-12-28 (cursor.com/pricing) no es la página del emisor: corregida a grok.com/plans y valor marcado como unverified. Se mantiene rank C por prudencia."
         }
       ]
     },
@@ -1897,6 +1928,130 @@
           "date": "2026-12-28",
           "event": "discovered",
           "note": "Página oficial de precios lista el plan Free ($0/mes) para uso personal. Tarjeta no indicada → unverified; cuotas concretas no capturadas → rank C."
+        }
+      ]
+    },
+    {
+      "id": "groq-free-tier",
+      "name": "Groq — nivel Free de la API (inferencia rápida)",
+      "issuer": "Groq",
+      "plan": "Free tier · API",
+      "rank": "C",
+      "status": "active",
+      "value": {
+        "verified": false,
+        "display": "Nivel Free $0/mes; los límites exactos solo se ven en la cuenta (no publicados)",
+        "amount": null
+      },
+      "officialUrl": "https://console.groq.com/docs/billing-faqs",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "El nivel Free no pide método de pago. Subir a Developer (que sí pide tarjeta/cuenta bancaria/SEPA) es una acción manual y el cargo solo llega a fin de mes; no hay subida automática."
+      },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "no",
+        "identity": "Cuenta (email/OAuth)",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": false
+      },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "evidence": [
+        {
+          "url": "https://console.groq.com/docs/billing-faqs",
+          "quote": "To upgrade from the Free tier to the Developer tier, you'll need to provide a valid payment method (credit card, US bank account, or SEPA debit account)."
+        },
+        {
+          "url": "https://console.groq.com/docs/billing-faqs",
+          "quote": "After downgrading: Your account returns to Free tier rate limits and restrictions"
+        },
+        {
+          "url": "https://console.groq.com/docs/rate-limits",
+          "quote": "Note that the limits shown below are the base limits for the Developer plan"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "event": "discovered",
+          "note": "Confirmado en las FAQ de facturación oficiales que existe un nivel Free y que el método de pago solo se exige para subir a Developer. Valores de cuota no publicados: valor unverified, rank C."
+        }
+      ]
+    },
+    {
+      "id": "sybil-free-inference-promo",
+      "name": "Sybil — inferencia gratis en todos los modelos abiertos (promo hasta el 1 de enero de 2027)",
+      "issuer": "Sybil",
+      "plan": "Promo de lanzamiento · API OpenAI-compatible + chat",
+      "rank": "B",
+      "status": "active",
+      "value": {
+        "verified": true,
+        "display": "Uso gratis de todos los modelos abiertos (chat y API) hasta el 1 de enero de 2027, 09:00 hora del Pacífico (17:00 UTC)",
+        "amount": "$0 durante la promo"
+      },
+      "officialUrl": "https://sybil.com/pricing",
+      "officialUrlVerified": true,
+      "deadline": "2027-01-01T17:00:00Z",
+      "permanent": false,
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "Desde el 1 de enero de 2027 17:00 UTC no hay plan gratuito: el uso pasa a pagarse con plan o créditos. Si no añades tarjeta ni créditos, no hay cargo automático; los pagos van por Stripe solo si tú los activas."
+      },
+      "requirements": {
+        "country": "Sin restricción indicada; registro con email o Google",
+        "card": "no",
+        "identity": "Cuenta (email o Google) + API key",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": false
+      },
+      "sourceLang": "en",
+      "firstSeen": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "evidence": [
+        {
+          "url": "https://docs.sybil.com/guides/getting-started",
+          "quote": "Inference is free until January 1, 2027: requests need a key, but no credits are charged."
+        },
+        {
+          "url": "https://sybil.com/pricing",
+          "quote": "Usage is free until January 1, 2027 at 9:00 AM Pacific Time. From then, a plan or credits pay for usage; there is no free plan."
+        },
+        {
+          "url": "https://docs.sybil.com/guides/billing",
+          "quote": "Inference is free until January 1, 2027. Requests need an API key, but no credits are charged and no plan allowance is used."
+        },
+        {
+          "url": "https://docs.sybil.com/guides/billing",
+          "quote": "Payments go through Stripe."
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "event": "discovered",
+          "note": "Confirmado en docs y pricing oficiales: inferencia gratis hasta el 1 de enero de 2027 09:00 PT. Registro con email o Google, sin tarjeta. Rank B por ventana corta (quedan ~57 h)."
         }
       ]
     }
