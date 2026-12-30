@@ -62,12 +62,11 @@ html, body {
 
 .tabs {
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
-  overflow-x: auto;
   padding: 10px 12px 2px;
   max-width: 760px;
   margin: 0 auto;
-  scrollbar-width: thin;
 }
 .tabs button {
   flex: 0 0 auto;
