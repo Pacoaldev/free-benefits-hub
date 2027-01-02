@@ -1,8 +1,8 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "lastScan": "2026-12-30T21:20:00Z",
-    "lastReport": "reports/2026-12-30.md",
+    "lastScan": "2027-01-02T14:50:00Z",
+    "lastReport": "reports/2027-01-02.md",
     "profile": {
       "country": "ES",
       "platform": "any",
@@ -264,7 +264,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://lightning.ai/pricing",
@@ -294,6 +294,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Confirmado en pricing: «Run 1 Studio free 24/7. No credit card. No commitments», plan Free $0 con 2 asientos / 2 GPU concurrentes / 50 GB."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "«Run 1 Studio free 24/7*. No credit card. No commitments.» Plan Free: 40 créditos/mes (240 al año)."
         }
       ]
     },
@@ -460,7 +465,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://docs.cohere.com/docs/rate-limits",
@@ -490,6 +495,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Docs de rate limits releídos: «Trial keys (and prod keys on newer Chat model variants) are limited to 1,000 API calls a month». Ayer la página no era legible; hoy sí."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "«Trial keys are free but limited in usage.» Trial: 1.000 llamadas/mes; 20 req/min en Chat."
         }
       ]
     },
@@ -705,7 +715,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://research.google.com/colaboratory/faq.html",
@@ -727,6 +737,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "FAQ releída: «free of charge access to computing resources, including GPUs and TPUs»."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "«Colab is a hosted Jupyter Notebook service that requires no setup to use and provides free of charge access to computing resources, including GPUs and TPUs.»"
         }
       ]
     },
@@ -767,7 +782,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://nic.eu.org",
@@ -793,6 +808,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "nic.eu.org sigue operativo y legible, con el mismo servicio gratuito de subdominios."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "nic.eu.org sigue operativo: «The main goal of EU.org is to provide free subdomain registration to users or non-profit organizations…»."
         }
       ]
     },
@@ -833,7 +853,7 @@
       },
       "sourceLang": "zh",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://www.alibabacloud.com/help/zh/model-studio/new-free-quota",
@@ -863,6 +883,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Ayuda oficial releída: los nuevos usuarios de Model Studio (Singapur) reciben cuota gratuita por modelo; solo en la región de Singapur."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "Ayuda oficial releída: cuota gratuita 90 días desde la activación, solo región Singapur; «免费额度用完后自动转为按量付费». El «免费额度用完即停» es opcional y está desactivado por defecto."
         }
       ]
     },
@@ -1023,7 +1048,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://github.com/features/copilot",
@@ -1045,6 +1070,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Página de planes releída: «No credit card required. Verified students have access to the GitHub Copilot Student plan»."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "«No credit card required. Verified students have access to the GitHub Copilot Student plan.»"
         }
       ]
     },
@@ -1086,7 +1116,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://azure.microsoft.com/en-us/free/students",
@@ -1108,6 +1138,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Confirmado: «Free (no credit card required) with a $100 credit… within 12 months»."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "«Free (no credit card required) with a $100 credit, which can be used within 12 months on most Azure products.»"
         }
       ]
     },
@@ -1207,7 +1242,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://www.figma.com/education/",
@@ -1233,6 +1268,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Confirmado en la página de educación: plan Education gratuito con nivel Professional tras verificar el estatus educativo."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "«Figma & FigJam are 100% free for students, educators and schools. No freemium or hidden upgrades, ever.»"
         }
       ]
     },
@@ -1331,7 +1371,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://www.notion.com/help/notion-for-education",
@@ -1361,6 +1401,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Página de ayuda releída: «There are two types of free Education Plans»."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "«The Education Plan for individual students and teachers: a free plan for a one-member workspace», con email de institución educativa (WHED) y re-verificación anual."
         }
       ]
     },
@@ -1402,7 +1447,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://education.github.com/pack",
@@ -1423,6 +1468,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Pack releído: los dominios gratuitos de socios siguen listados (Name.com .live/.studio/.app/.dev y más)."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "Pack releído: Namecheap «1 year domain name registration on the .me TLD»; «One standard .TECH domain free for 1 year»; Name.com mantiene dominio gratuito del socio (duración no indicada)."
         }
       ]
     },
@@ -1464,7 +1514,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-27",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://education.github.com/pack",
@@ -1476,6 +1526,11 @@
           "date": "2026-12-27",
           "event": "discovered",
           "note": "Confirmado en la página oficial del pack; tarjeta no declarada (unverified) → rank B."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "Pack releído: «Offer Pro Account, including 10 servers. Free for 2 years.»"
         }
       ]
     },
@@ -1517,7 +1572,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-27",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://education.github.com/pack",
@@ -1529,6 +1584,11 @@
           "date": "2026-12-27",
           "event": "discovered",
           "note": "Confirmado en la página oficial del pack; tarjeta no declarada (unverified) → rank B."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "Pack releído: «Enjoy a credit of $13 USD per month for 24 months.» Sigue siendo crédito de $13/mes durante 24 meses (no plan gratuito); tarjeta no declarada."
         }
       ]
     },
@@ -1570,7 +1630,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-27",
-      "lastChecked": "2026-12-27",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://education.github.com/pack",
@@ -1582,6 +1642,11 @@
           "date": "2026-12-27",
           "event": "discovered",
           "note": "Confirmado en la página oficial del pack; tarjeta no declarada (unverified) → rank C."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "Pack releído: «Offer Free access to all Termius Pro and Termius Team features, while you're a student.»"
         }
       ]
     },
@@ -1622,7 +1687,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-28",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://antigravity.google/pricing",
@@ -1643,6 +1708,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Confirmado el plan «For individuals $0/month»; los modelos citados en la página pasan a llamarse Gemini Neon y Gemini Carbon (antes Helium/Hydrogen)."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "«Start building for free… For individuals $0/month»."
         }
       ]
     },
@@ -1683,7 +1753,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-28",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://mistral.ai/pricing",
@@ -1704,6 +1774,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Pricing releído: el plan Free sigue publicado («Start Free»)."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "«Yes, Mistral’s Free plan provides limited access to Vibe, including our latest models, chat, search, creation»."
         }
       ]
     },
@@ -1796,7 +1871,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-28",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://devin.ai/pricing",
@@ -1817,6 +1892,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Pricing releído: sigue mencionando Free mode (2 sesiones concurrentes por usuario) y Enterprise; no aclara si el plan Free exige un plan de ChatGPT de pago."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "Pricing releído: «Free $0/month»; «2 concurrent sessions in Free mode per user»; «$200 Cloud credit for 30 days»."
         }
       ]
     },
@@ -1857,7 +1937,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-28",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://www.netlify.com/pricing/",
@@ -1874,6 +1954,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Pricing releído: «Free — $0 forever», con límite de 300 créditos."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "«### Free — $0 forever»."
         }
       ]
     },
@@ -1914,7 +1999,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-28",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://render.com/pricing",
@@ -1931,6 +2016,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Pricing releído: sigue ofreciendo despliegue gratuito (web services, workers, static)."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "«Deploy for free, scale compute as you need.» Tabla de planes: Free $0/month, 512 MB RAM."
         }
       ]
     },
@@ -1971,7 +2061,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-28",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://deno.com/deploy/pricing",
@@ -1988,6 +2078,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Pricing releído: plan Free $0/month para uso personal y proyectos pequeños."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "«Free · $0/month · For personal use and smaller projects»."
         }
       ]
     },
@@ -2028,7 +2123,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-30",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://console.groq.com/docs/billing-faqs",
@@ -2048,6 +2143,11 @@
           "date": "2026-12-30",
           "event": "discovered",
           "note": "Confirmado en las FAQ de facturación oficiales que existe un nivel Free y que el método de pago solo se exige para subir a Developer. Valores de cuota no publicados: valor unverified, rank C."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "FAQ de facturación releídas: el método de pago solo se exige para subir a Developer; se puede volver al nivel Free."
         }
       ]
     },
@@ -2057,7 +2157,7 @@
       "issuer": "Sybil",
       "plan": "Promo de lanzamiento · API OpenAI-compatible + chat",
       "rank": "B",
-      "status": "active",
+      "status": "archived",
       "value": {
         "verified": true,
         "display": "Uso gratis de todos los modelos abiertos (chat y API) hasta el 1 de enero de 2027, 09:00 hora del Pacífico (17:00 UTC)",
@@ -2088,7 +2188,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-30",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://docs.sybil.com/guides/getting-started",
@@ -2105,6 +2205,10 @@
         {
           "url": "https://docs.sybil.com/guides/billing",
           "quote": "Payments go through Stripe."
+        },
+        {
+          "url": "https://sybil.com/pricing",
+          "quote": "There is no free plan."
         }
       ],
       "history": [
@@ -2117,6 +2221,11 @@
           "date": "2026-12-30",
           "event": "rechecked",
           "note": "Pricing releído 21:20 UTC: «Usage is free until January 1, 2027 at 9:00 AM Pacific Time. From then, a plan or credits pay for usage; there is no free plan». Quedan ~44 h → entra en el aviso obligatorio de 48 h."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "archived",
+          "note": "Promo terminada el 2027-01-01 a las 17:00 UTC. Pricing releído hoy: «There is no free plan.», sin plan gratuito y con pago por créditos/plan (pago solo si el usuario lo activa). Se archiva conservando historial y evidencias."
         }
       ]
     },
@@ -2157,7 +2266,7 @@
       },
       "sourceLang": "en",
       "firstSeen": "2026-12-30",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-02",
       "evidence": [
         {
           "url": "https://www.requesty.ai/pricing",
@@ -2181,6 +2290,63 @@
           "date": "2026-12-30",
           "event": "discovered",
           "note": "Confirmado en la página oficial de precios: plan Free $0 con 200 peticiones al día a los modelos gratuitos, sin tarjeta y con residencia de datos en la UE. Rank B (mismo perfil que OpenRouter :free, con más cuota diaria)."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "rechecked",
+          "note": "«with a limit of 200 requests per day and no credit card required». Plan Free $0; el plan de pago (5% de margen) es opcional."
+        }
+      ]
+    },
+    {
+      "id": "neon-free-plan",
+      "name": "Neon — plan Free de Postgres gestionado (Lakebase)",
+      "issuer": "Neon",
+      "plan": "Free · Lakebase Postgres",
+      "rank": "B",
+      "status": "active",
+      "value": {
+        "verified": true,
+        "display": "Plan Free $0: Postgres gestionado gratis, sin límite de tiempo y sin tarjeta de crédito",
+        "amount": "$0"
+      },
+      "officialUrl": "https://neon.com/pricing",
+      "officialUrlVerified": true,
+      "deadline": null,
+      "permanent": true,
+      "autoRenewal": {
+        "risk": false,
+        "date": null,
+        "note": "Plan gratuito sin límite de tiempo; los planes de pago son por uso y solo se activan si los contratas."
+      },
+      "requirements": {
+        "country": "Sin restricción indicada; válido desde España",
+        "card": "no",
+        "identity": "Cuenta (email/GitHub)",
+        "region": "global",
+        "newUserOnly": false
+      },
+      "flags": {
+        "creditCard": false,
+        "autoRenewal": false,
+        "identity": true,
+        "region": false,
+        "newUserOnly": false
+      },
+      "sourceLang": "en",
+      "firstSeen": "2027-01-02",
+      "lastChecked": "2027-01-02",
+      "evidence": [
+        {
+          "url": "https://neon.com/pricing",
+          "quote": "Build and learn free with no time limits and no credit card required."
+        }
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "event": "discovered",
+          "note": "Pricing oficial releído hoy: plan Free $0, «Build and learn free with no time limits and no credit card required.» Sin tarjeta y sin límite de tiempo. Rank B (mismo perfil que Supabase Free)."
         }
       ]
     }
