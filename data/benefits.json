@@ -2209,6 +2209,14 @@
         {
           "url": "https://sybil.com/pricing",
           "quote": "There is no free plan."
+        },
+        {
+          "url": "https://sybil.com/pricing",
+          "quote": "Buy credits from $10 and pay each model's list price per request."
+        },
+        {
+          "url": "https://sybil.com/pricing",
+          "quote": "Payment Required: your account has no plan usage left right now and not enough credits to start a request. Choose a plan or add credits in Billing. There is no free plan."
         }
       ],
       "history": [
@@ -2226,6 +2234,11 @@
           "date": "2027-01-02",
           "event": "archived",
           "note": "Promo terminada el 2027-01-01 a las 17:00 UTC. Pricing releído hoy: «There is no free plan.», sin plan gratuito y con pago por créditos/plan (pago solo si el usuario lo activa). Se archiva conservando historial y evidencias."
+        },
+        {
+          "date": "2027-01-02",
+          "event": "archived",
+          "note": "Confirmado en pricing tras aviso del usuario: para usar Sybil hay que comprar créditos prepago «Buy credits from $10» (planes no a la venta ahora mismo) y «There is no free plan». No aplica al perfil sin tarjeta; sigue archivado."
         }
       ]
     },
